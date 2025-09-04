@@ -1,0 +1,36 @@
+<%= render 'flash' %>
+
+<h1>Kirjan tiedot</h1>
+<h2>
+    <%= @book.name %>
+</h2>
+<p> Kirjailija:
+    <strong>
+        <%= @book.author %>
+    </strong>
+</p>
+<p> Julkaistu:
+    <%= @book.published_at %>
+</p>
+<p> Kieli:
+    <% if @book.language.present? %>
+        <%= @book.language %>
+    <% else %>
+         <em>Ei määritelty</em> 
+        <% end %>
+</p>
+
+
+<p>
+<%= link_to "Edit", edit_book_path(@book) %>
+</p>
+<p>
+<%= link_to "Delete", book_path(@book), data: {
+    turbo_method: :delete,
+    turbo_confirm: "Are you sure you want to delete '#{@book.name}'?"
+} %>
+</p>
+
+<p>
+<%= link_to "Back to books", books_path %>
+</p>

@@ -1,0 +1,16 @@
+h1 {
+  text-align: center;
+  background-color: #f5d3de;
+  color: #022f52;
+}
+header {
+  background-image: url("books1.jpg");
+  height: 300px;
+}
+
+.field_with_errors {
+  display: inline;
+}
+.field_with_errors label {
+  color: red;
+}

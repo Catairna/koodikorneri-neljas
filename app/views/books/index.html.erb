@@ -1,0 +1,10 @@
+
+<%= render 'flash' %>
+
+
+<h1>Books</h1>
+<%= link_to "Back", root_path %>
+<%= link_to "New book", new_book_path %>
+<ul>
+<%= render  @books %>
+</ul>
